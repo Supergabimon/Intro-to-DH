@@ -20,7 +20,7 @@ const CONFIG = {
   source: "api",
 
   // Optional: only one collection (the 8-character key in the collection's URL), "" = whole library
-  collectionKey: "IHL8JKP6",     // dh_unibe → lecture-introduction
+  collectionKey: "XGAWK9XQ",     // dh_unibe → lecture-introduction
 
   // Citation style (any CSL style id, e.g. "apa", "chicago-author-date", "modern-language-association")
   style: "chicago-author-date",
